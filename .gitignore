@@ -1,0 +1,69 @@
+# ======================================================
+# 📦 Node & TypeScript Backend - .gitignore
+# Project: PrettyMail (Backend)
+# ======================================================
+
+# 🧩 Node dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# 🏗️ Build output
+dist/
+build/
+.cache/
+.temp/
+
+# 🧠 TypeScript
+*.tsbuildinfo
+tsconfig.tsbuildinfo
+
+# ⚙️ Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# 🪣 Logs
+logs/
+*.log
+logs/*.log
+debug.log
+error.log
+
+# 🧰 OS / Editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 🧪 Test coverage / reports
+coverage/
+*.lcov
+.nyc_output/
+
+# 🧾 Database / Prisma
+prisma/dev.db
+prisma/dev.db-journal
+*.sqlite
+*.sqlite-journal
+
+# 📂 Runtime data
+tmp/
+temp/
+uploads/
+sessions/
+
+# 🧱 Lock files (optional if using a specific package manager)
+# Uncomment only one depending on your setup
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# 🪶 Git keepers
+!.gitkeep

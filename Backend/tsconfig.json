@@ -1,0 +1,40 @@
+{
+  "compilerOptions": {
+    /* ===== File Paths ===== */
+    "rootDir": "./src",
+    "outDir": "./dist",
+
+    /* ===== Module System ===== */
+    "module": "NodeNext",             // Enables import/export syntax for Node
+    "moduleResolution": "NodeNext",   // Required for ESM
+    "target": "ES2022",               // Compatible with Node 18+ features
+    "types": ["node"],                // Enable Node.js typings
+    "lib": ["ESNext"],
+
+    /* ===== Output Options ===== */
+    "sourceMap": true,
+    "declaration": true,
+    "declarationMap": true,
+
+    /* ===== Type Checking ===== */
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "skipLibCheck": true,
+
+    /* ===== Module Behavior ===== */
+    "esModuleInterop": true,          // Fixes default import issues
+    "verbatimModuleSyntax": true,     // Keeps import/export exactly as written
+    "isolatedModules": true,
+    "moduleDetection": "force",
+
+    /* ===== JSX (Not Needed in Backend) ===== */
+    // You can safely remove this line:
+    // "jsx": "react-jsx",
+
+    /* ===== Misc ===== */
+    "noUncheckedSideEffectImports": true
+  },
+  "include": ["src"],                 // Include only your backend source files
+  "exclude": ["node_modules", "dist"] // Prevent unnecessary compilation
+}
